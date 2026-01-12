@@ -1,6 +1,6 @@
 # Face Recognition System
 
-A face recognition system for graduation ceremonies with three different algorithms.
+A computer vision project using image processing techniques for face detection and recognition. A face recognition system for graduation ceremonies with three different algorithms.
 
 ## What's Included
 
