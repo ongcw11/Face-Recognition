@@ -1,0 +1,11 @@
+opencv-python
+numpy
+pandas
+torch
+torchvision
+facenet-pytorch
+qrcode
+pyzbar
+Pillow
+scikit-learn
+joblib
